@@ -1,2 +1,11 @@
-# changwuzhi-juan6-furniture-knowledge
-Design history coursework: traceable knowledge graph of furniture judgments in Chang Wu Zhi, volume 6
+# 《长物志》卷六家具判断知识库
+
+本仓库记录文震亨《长物志》卷六“几榻”中的器物、特征与判断关系，供《设计史论》课程作业复核。资料范围限于卷六一手文本。辅助研究资料用于背景说明，不计入知识元数量。
+
+- [动态知识图谱](index.html)（下载后用浏览器打开）
+- [知识关系表](data/knowledge_relations.csv)
+- [图谱数据](data/knowledge_graph.json)
+
+当前人工核录 23 条知识元，图谱有 51 个去重节点和 46 条有向关系。每条知识元保存原文片段、页面行号和来源网址。关系由“器物具有特征”和“特征得到判断”组成。图谱布局是阅读辅助，不代表历史影响或传播路径。
+
+一手文本为[识典古籍《长物志》卷六](https://www.shidianguji.com/book/NGJ892411999010257117552/chapter/1luy6r58930v7)。网页个别段落可能有转写或断句问题，使用数据时请回查原文。
