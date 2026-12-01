@@ -376,8 +376,8 @@
       "target": "传统主义者",
       "source_id": "S1",
       "locator": "印刷第319页；教材核验摘页.pdf",
-      "evidence": "教材记载两派围绕家居与工匠地位的争论",
-      "quote": "功能主义(ftinkis)与传统主义(tradis)之间的争论加剧"
+      "evidence": "教材记载两派围绕家居与工匠地位的争论；原页印刷为funkis，OCR提取误作ftinkis",
+      "quote": "功能主义（funkis）与传统主义（tradis）之间的争论加剧"
     },
     {
       "id": "E22",
