@@ -3,7 +3,8 @@
   "sources": {
     "S1": "维克多·马格林：《世界设计史2》，第26章，江苏凤凰美术出版社，2020年，第314—320页（本地章节PDF）",
     "S2": "Nationalmuseum, Designmagasinet, https://www.nationalmuseum.se/en/webtour/designmagasinet",
-    "S3": "ArkDes, The Stockholm Exhibition 1930, https://arkdes.se/en/the-collection/themes/collection-exhibition-2024-2025/the-stockholm-exhibition-1930/"
+    "S3": "ArkDes, The Stockholm Exhibition 1930, https://arkdes.se/en/the-collection/themes/collection-exhibition-2024-2025/the-stockholm-exhibition-1930/",
+    "S4": "Nationalmuseum, “Grocerie cupboard Praktika”, collection item NMK 353/2016, https://collection.nationalmuseum.se/en/collection/item/210483/"
   },
   "nodes": [
     {
@@ -145,6 +146,18 @@
     {
       "id": "阿斯普朗德",
       "kind": "人物与群体"
+    },
+    {
+      "id": "1934标准展览",
+      "kind": "展览与文本"
+    },
+    {
+      "id": "反响冷淡",
+      "kind": "受众与结果"
+    },
+    {
+      "id": "Praktika储物柜",
+      "kind": "产品与空间"
     }
   ],
   "edges": [
@@ -499,14 +512,48 @@
       "locator": "印刷第320页；教材核验摘页.pdf",
       "evidence": "教材记载1937年收购及其后社会需求导向",
       "quote": "1937年被瑞典合作联盟"
+    },
+    {
+      "id": "E33",
+      "year": "1934",
+      "source": "Praktika餐具",
+      "relation": "展出于",
+      "target": "1934标准展览",
+      "source_id": "S2",
+      "locator": "Nationalmuseum，Designmagasinet，Praktika条目Description",
+      "quote": "presented at the 1934 Standard exhibition",
+      "evidence": "国家博物馆记载Praktika餐具在1934年标准化展览展出"
+    },
+    {
+      "id": "E34",
+      "year": "1934",
+      "source": "Praktika餐具",
+      "relation": "公众反应",
+      "target": "反响冷淡",
+      "source_id": "S2",
+      "locator": "Nationalmuseum，Designmagasinet，Praktika条目Description",
+      "quote": "aroused scant interest",
+      "evidence": "馆方称该系列反响冷淡，数年后停产"
+    },
+    {
+      "id": "E35",
+      "year": "1930年代",
+      "source": "Praktika储物柜",
+      "relation": "制造方",
+      "target": "古斯塔夫斯贝里",
+      "source_id": "S4",
+      "locator": "馆藏编号NMK 353/2016，Artist/Maker与Dates Made",
+      "quote": "Manufacturer: Gustavsberg",
+      "evidence": "馆藏目录记录同名Praktika储物柜由古斯塔夫斯贝里制造，年代为1930年代；与餐具分别著录"
     }
   ],
   "statistics": {
-    "sources": 3,
-    "edges": 32,
-    "nodes": 35,
-    "relation_types": 23,
+    "sources": 4,
+    "knowledge_units": 35,
+    "edges": 35,
+    "nodes": 38,
+    "relation_types": 25,
     "node_kinds": 6,
-    "source_checked": 32
+    "source_checked": 35
   }
 }
