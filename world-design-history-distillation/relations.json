@@ -1,0 +1,261 @@
+[
+  {
+    "subject": "手斧",
+    "predicate": "可能用于",
+    "object": "求偶展示",
+    "ku_id": "KU01",
+    "evidence_id": "EV01"
+  },
+  {
+    "subject": "奥贝德制陶者",
+    "predicate": "借助",
+    "object": "慢转陶轮",
+    "ku_id": "KU02",
+    "evidence_id": "EV02"
+  },
+  {
+    "subject": "罗马法律",
+    "predicate": "保护",
+    "object": "契约与财产",
+    "ku_id": "KU03",
+    "evidence_id": "EV03"
+  },
+  {
+    "subject": "饰稿员或插图师",
+    "predicate": "负责",
+    "object": "手抄本图饰",
+    "ku_id": "KU04",
+    "evidence_id": "EV04"
+  },
+  {
+    "subject": "兵马俑工匠",
+    "predicate": "手工添加",
+    "object": "面部细节",
+    "ku_id": "KU05",
+    "evidence_id": "EV05"
+  },
+  {
+    "subject": "阿尔都斯",
+    "predicate": "使用斜体印制",
+    "object": "口袋书",
+    "ku_id": "KU06",
+    "evidence_id": "EV06"
+  },
+  {
+    "subject": "奥巴",
+    "predicate": "拥有",
+    "object": "宫廷工匠制作的器物",
+    "ku_id": "KU07",
+    "evidence_id": "EV07"
+  },
+  {
+    "subject": "平版印刷",
+    "predicate": "用于",
+    "object": "儿童与成人插图书",
+    "ku_id": "KU08",
+    "evidence_id": "EV08"
+  },
+  {
+    "subject": "英国早期设计学校",
+    "predicate": "选作绘画教具",
+    "object": "历史产品",
+    "ku_id": "KU09",
+    "evidence_id": "EV09"
+  },
+  {
+    "subject": "拉斯金",
+    "predicate": "质疑",
+    "object": "建筑与室内的过度精整",
+    "ku_id": "KU10",
+    "evidence_id": "EV10"
+  },
+  {
+    "subject": "1873年维也纳博览会",
+    "predicate": "分馆展示",
+    "object": "机械、美术与农业",
+    "ku_id": "KU11",
+    "evidence_id": "EV11"
+  },
+  {
+    "subject": "德累斯顿",
+    "predicate": "向德国公众介绍",
+    "object": "凡·德·维尔德的作品",
+    "ku_id": "KU12",
+    "evidence_id": "EV12"
+  },
+  {
+    "subject": "家用缝纫机",
+    "predicate": "整合",
+    "object": "木桌与抽屉",
+    "ku_id": "KU13",
+    "evidence_id": "EV13"
+  },
+  {
+    "subject": "吕西安·亨利",
+    "predicate": "用于柱式装饰",
+    "object": "澳大利亚原生动植物",
+    "ku_id": "KU14",
+    "evidence_id": "EV14"
+  },
+  {
+    "subject": "《太阳》杂志",
+    "predicate": "采用",
+    "object": "横断面木版印刷",
+    "ku_id": "KU15",
+    "evidence_id": "EV15"
+  },
+  {
+    "subject": "加尔各答艺术工作室",
+    "predicate": "描绘",
+    "object": "印度教神祇",
+    "ku_id": "KU16",
+    "evidence_id": "EV16"
+  },
+  {
+    "subject": "勒·柯布西耶",
+    "predicate": "在巴黎设工作室生产",
+    "object": "现代家具",
+    "ku_id": "KU17",
+    "evidence_id": "EV17"
+  },
+  {
+    "subject": "马里内蒂的实验排版",
+    "predicate": "组合",
+    "object": "文字、声音与图形",
+    "ku_id": "KU18",
+    "evidence_id": "EV18"
+  },
+  {
+    "subject": "一战时期的国内宣传",
+    "predicate": "被称作",
+    "object": "公共信息",
+    "ku_id": "KU19",
+    "evidence_id": "EV19"
+  },
+  {
+    "subject": "马列维奇的实验茶具",
+    "predicate": "停留于",
+    "object": "试作阶段",
+    "ku_id": "KU20",
+    "evidence_id": "EV20"
+  },
+  {
+    "subject": "米斯时期的包豪斯",
+    "predicate": "整合",
+    "object": "家具、金属与壁画工作室",
+    "ku_id": "KU21",
+    "evidence_id": "EV21"
+  },
+  {
+    "subject": "雪铁龙C3",
+    "predicate": "配置",
+    "object": "前二后一的三座布局",
+    "ku_id": "KU22",
+    "evidence_id": "EV22"
+  },
+  {
+    "subject": "壳牌广告",
+    "predicate": "追求",
+    "object": "品牌忠诚度",
+    "ku_id": "KU23",
+    "evidence_id": "EV23"
+  },
+  {
+    "subject": "鲍姆贝格尔的PKZ海报",
+    "predicate": "以局部呈现",
+    "object": "外套与商标",
+    "ku_id": "KU24",
+    "evidence_id": "EV24"
+  },
+  {
+    "subject": "米切斯拉夫·博曼",
+    "predicate": "在商业海报中使用",
+    "object": "摄影元素",
+    "ku_id": "KU25",
+    "evidence_id": "EV25"
+  },
+  {
+    "subject": "萨沃伊花瓶",
+    "predicate": "得名于",
+    "object": "赫尔辛基饭店的使用场所",
+    "ku_id": "KU26",
+    "evidence_id": "EV26"
+  },
+  {
+    "subject": "内比奥罗铸字厂",
+    "predicate": "铸造",
+    "object": "贝蒂瑞负责的字体",
+    "ku_id": "KU27",
+    "evidence_id": "EV27"
+  },
+  {
+    "subject": "雷蒙德·罗维与鲍尔·克瑞特",
+    "predicate": "共同设计",
+    "object": "百老汇特快列车内饰",
+    "ku_id": "KU28",
+    "evidence_id": "EV28"
+  },
+  {
+    "subject": "《造型》杂志的版面",
+    "predicate": "组合",
+    "object": "照片与木刻",
+    "ku_id": "KU29",
+    "evidence_id": "EV29"
+  },
+  {
+    "subject": "智利经济发展局",
+    "predicate": "向企业提供",
+    "object": "贷款",
+    "ku_id": "KU30",
+    "evidence_id": "EV30"
+  },
+  {
+    "subject": "马什曼兄弟",
+    "predicate": "采用",
+    "object": "澳大利亚动植物装饰",
+    "ku_id": "KU31",
+    "evidence_id": "EV31"
+  },
+  {
+    "subject": "奥斯曼制鞋业",
+    "predicate": "依托",
+    "object": "分散的小作坊",
+    "ku_id": "KU32",
+    "evidence_id": "EV32"
+  },
+  {
+    "subject": "塞拉利昂公司",
+    "predicate": "进口",
+    "object": "印刷机",
+    "ku_id": "KU33",
+    "evidence_id": "EV33"
+  },
+  {
+    "subject": "印度陶工",
+    "predicate": "面临竞争",
+    "object": "进口搪瓷器皿",
+    "ku_id": "KU34",
+    "evidence_id": "EV34"
+  },
+  {
+    "subject": "《美术生活》的出版方",
+    "predicate": "希望展示",
+    "object": "自身印刷技术",
+    "ku_id": "KU35",
+    "evidence_id": "EV35"
+  },
+  {
+    "subject": "《资生堂月刊》",
+    "predicate": "于1933年改名为",
+    "object": "《资生堂美术》",
+    "ku_id": "KU36",
+    "evidence_id": "EV36"
+  },
+  {
+    "subject": "查尔斯与雷·伊姆斯",
+    "predicate": "为海军设计",
+    "object": "胶合板夹板",
+    "ku_id": "KU37",
+    "evidence_id": "EV37"
+  }
+]
