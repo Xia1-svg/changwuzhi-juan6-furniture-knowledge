@@ -746,5 +746,181 @@
     "claim_scope": "教材陈述",
     "independence_group": "马格林世界设计史",
     "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-02",
+    "ku_id": "KU03-02",
+    "field": "共享",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第2页",
+    "original_quote": "各种行业手艺人共享了同一个社会身份",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-03",
+    "ku_id": "KU03-03",
+    "field": "提及",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第3页",
+    "original_quote": "悬挂在店铺上方公共标示牌上的图像",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-04",
+    "ku_id": "KU03-04",
+    "field": "在烧制后呈现",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第4页",
+    "original_quote": "烧制后才会出现所需的颜色",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-05",
+    "ku_id": "KU03-05",
+    "field": "描绘",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第4页",
+    "original_quote": "妇女们聚集在公共水井旁",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-06",
+    "ku_id": "KU03-06",
+    "field": "回应",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第4页",
+    "original_quote": "为了居家舒适和美观需要而设计的",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-07",
+    "ku_id": "KU03-07",
+    "field": "可能便利",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第5页",
+    "original_quote": "其轻便的设计可能是由于奴隶需要在主人外出时携带这些折叠椅",
+    "claim_scope": "教材转述推测",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-08",
+    "ku_id": "KU03-08",
+    "field": "用运转理论构思",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第6页",
+    "original_quote": "为机械装置运转构思新的理论，并基于这些理论设计或发明新的设备",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-09",
+    "ku_id": "KU03-09",
+    "field": "将圆形字母写在",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第7页",
+    "original_quote": "他们在莎草纸手稿上书写这些文字",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-10",
+    "ku_id": "KU03-10",
+    "field": "用于",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第7页",
+    "original_quote": "切割大理石及锻造厂制铁",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-11",
+    "ku_id": "KU03-11",
+    "field": "以模具成批制作",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第8页",
+    "original_quote": "用模具制造器物成了批量生产小件器物的基本方式",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-12",
+    "ku_id": "KU03-12",
+    "field": "使用",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第8页",
+    "original_quote": "地方法官使用的克尔利斯椅",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-13",
+    "ku_id": "KU03-13",
+    "field": "以行业图像指示经营内容",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第9页",
+    "original_quote": "拉磨的骡子则表示面包师",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-14",
+    "ku_id": "KU03-14",
+    "field": "用于发布",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第9页",
+    "original_quote": "用于宣传在售地产、公布潜逃债务人及招领失物",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-15",
+    "ku_id": "KU03-15",
+    "field": "刻在",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第11页",
+    "original_quote": "它们被刻在赞美王权的公共古迹上",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-16",
+    "ku_id": "KU03-16",
+    "field": "出土于",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第11页",
+    "original_quote": "这件银制器皿出土于丹麦希默兰半岛",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV03-17",
+    "ku_id": "KU03-17",
+    "field": "选作城市标志",
+    "source_id": "S03",
+    "source_span": "章节 PDF 第12页",
+    "original_quote": "拜占庭选择将星星和新月作为标志",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
   }
 ]

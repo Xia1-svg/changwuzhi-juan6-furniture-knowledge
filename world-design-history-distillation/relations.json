@@ -474,5 +474,117 @@
     "object": "输入的铜与锡",
     "ku_id": "KU02-19",
     "evidence_id": "EV02-19"
+  },
+  {
+    "subject": "制作器物的各行手艺人",
+    "predicate": "共享",
+    "object": "器物制造者的社会身份",
+    "ku_id": "KU03-02",
+    "evidence_id": "EV03-02"
+  },
+  {
+    "subject": "古希腊作家的记述",
+    "predicate": "提及",
+    "object": "店铺上方的图像标牌",
+    "ku_id": "KU03-03",
+    "evidence_id": "EV03-03"
+  },
+  {
+    "subject": "希腊陶器上的化妆土图案",
+    "predicate": "在烧制后呈现",
+    "object": "预期的颜色",
+    "ku_id": "KU03-04",
+    "evidence_id": "EV03-04"
+  },
+  {
+    "subject": "希腊陶艺画家",
+    "predicate": "描绘",
+    "object": "公共水井旁聚集的妇女",
+    "ku_id": "KU03-05",
+    "evidence_id": "EV03-05"
+  },
+  {
+    "subject": "克里斯莫斯椅",
+    "predicate": "回应",
+    "object": "居家舒适与美观的需要",
+    "ku_id": "KU03-06",
+    "evidence_id": "EV03-06"
+  },
+  {
+    "subject": "希腊X型折叠椅的轻便设计",
+    "predicate": "可能便利",
+    "object": "随行携带",
+    "ku_id": "KU03-07",
+    "evidence_id": "EV03-07"
+  },
+  {
+    "subject": "部分希腊发明家",
+    "predicate": "用运转理论构思",
+    "object": "新的设备",
+    "ku_id": "KU03-08",
+    "evidence_id": "EV03-08"
+  },
+  {
+    "subject": "希腊抄写员",
+    "predicate": "将圆形字母写在",
+    "object": "莎草纸手稿上",
+    "ku_id": "KU03-09",
+    "evidence_id": "EV03-09"
+  },
+  {
+    "subject": "罗马水力设施",
+    "predicate": "用于",
+    "object": "锯木、切割大理石及制铁",
+    "ku_id": "KU03-10",
+    "evidence_id": "EV03-10"
+  },
+  {
+    "subject": "罗马工匠",
+    "predicate": "以模具成批制作",
+    "object": "金属和陶瓷小件",
+    "ku_id": "KU03-11",
+    "evidence_id": "EV03-11"
+  },
+  {
+    "subject": "罗马地方法官",
+    "predicate": "使用",
+    "object": "克尔利斯椅",
+    "ku_id": "KU03-12",
+    "evidence_id": "EV03-12"
+  },
+  {
+    "subject": "罗马面包师",
+    "predicate": "以行业图像指示经营内容",
+    "object": "拉磨的骡子",
+    "ku_id": "KU03-13",
+    "evidence_id": "EV03-13"
+  },
+  {
+    "subject": "罗马的libelli告示",
+    "predicate": "用于发布",
+    "object": "地产出售与失物招领等信息",
+    "ku_id": "KU03-14",
+    "evidence_id": "EV03-14"
+  },
+  {
+    "subject": "罗马王室碑文",
+    "predicate": "刻在",
+    "object": "赞美王权的公共古迹上",
+    "ku_id": "KU03-15",
+    "evidence_id": "EV03-15"
+  },
+  {
+    "subject": "古讷斯楚普银锅",
+    "predicate": "出土于",
+    "object": "丹麦希默兰半岛",
+    "ku_id": "KU03-16",
+    "evidence_id": "EV03-16"
+  },
+  {
+    "subject": "拜占庭城",
+    "predicate": "选作城市标志",
+    "object": "星与新月",
+    "ku_id": "KU03-17",
+    "evidence_id": "EV03-17"
   }
 ]

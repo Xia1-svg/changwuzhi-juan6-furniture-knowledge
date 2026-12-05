@@ -408,3 +408,99 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EV02-19 | KU02-19 | 依赖 | S02 | 章节 PDF 第18页 | 必须依靠进口来获得这些金属 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
 
+## EV03-02
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-02 | KU03-02 | 共享 | S03 | 章节 PDF 第2页 | 各种行业手艺人共享了同一个社会身份 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-03
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-03 | KU03-03 | 提及 | S03 | 章节 PDF 第3页 | 悬挂在店铺上方公共标示牌上的图像 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-04
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-04 | KU03-04 | 在烧制后呈现 | S03 | 章节 PDF 第4页 | 烧制后才会出现所需的颜色 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-05
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-05 | KU03-05 | 描绘 | S03 | 章节 PDF 第4页 | 妇女们聚集在公共水井旁 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-06
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-06 | KU03-06 | 回应 | S03 | 章节 PDF 第4页 | 为了居家舒适和美观需要而设计的 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-07
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-07 | KU03-07 | 可能便利 | S03 | 章节 PDF 第5页 | 其轻便的设计可能是由于奴隶需要在主人外出时携带这些折叠椅 | 教材转述推测 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-08
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-08 | KU03-08 | 用运转理论构思 | S03 | 章节 PDF 第6页 | 为机械装置运转构思新的理论，并基于这些理论设计或发明新的设备 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-09
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-09 | KU03-09 | 将圆形字母写在 | S03 | 章节 PDF 第7页 | 他们在莎草纸手稿上书写这些文字 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-10
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-10 | KU03-10 | 用于 | S03 | 章节 PDF 第7页 | 切割大理石及锻造厂制铁 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-11
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-11 | KU03-11 | 以模具成批制作 | S03 | 章节 PDF 第8页 | 用模具制造器物成了批量生产小件器物的基本方式 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-12
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-12 | KU03-12 | 使用 | S03 | 章节 PDF 第8页 | 地方法官使用的克尔利斯椅 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-13
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-13 | KU03-13 | 以行业图像指示经营内容 | S03 | 章节 PDF 第9页 | 拉磨的骡子则表示面包师 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-14
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-14 | KU03-14 | 用于发布 | S03 | 章节 PDF 第9页 | 用于宣传在售地产、公布潜逃债务人及招领失物 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-15
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-15 | KU03-15 | 刻在 | S03 | 章节 PDF 第11页 | 它们被刻在赞美王权的公共古迹上 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-16
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-16 | KU03-16 | 出土于 | S03 | 章节 PDF 第11页 | 这件银制器皿出土于丹麦希默兰半岛 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV03-17
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV03-17 | KU03-17 | 选作城市标志 | S03 | 章节 PDF 第12页 | 拜占庭选择将星星和新月作为标志 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
