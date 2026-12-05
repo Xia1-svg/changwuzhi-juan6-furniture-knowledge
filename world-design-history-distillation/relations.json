@@ -257,5 +257,96 @@
     "object": "胶合板夹板",
     "ku_id": "KU37",
     "evidence_id": "EV37"
+  },
+  {
+    "subject": "早期工具制造与后来的产品设计",
+    "predicate": "共有",
+    "object": "面向具体需要的目的性",
+    "ku_id": "KU01-02",
+    "evidence_id": "EV01-02"
+  },
+  {
+    "subject": "教材引述的符号分类",
+    "predicate": "以语法标记区分",
+    "object": "类文字与书写系统",
+    "ku_id": "KU01-03",
+    "evidence_id": "EV01-03"
+  },
+  {
+    "subject": "史前技术史叙述",
+    "predicate": "需要考虑",
+    "object": "地方地理条件",
+    "ku_id": "KU01-04",
+    "evidence_id": "EV01-04"
+  },
+  {
+    "subject": "奥杜韦石片与石核",
+    "predicate": "分别用于",
+    "object": "切割与砍斫",
+    "ku_id": "KU01-05",
+    "evidence_id": "EV01-05"
+  },
+  {
+    "subject": "阿舍利手斧",
+    "predicate": "按轮廓分为",
+    "object": "心形、锥形和卵形",
+    "ku_id": "KU01-06",
+    "evidence_id": "EV01-06"
+  },
+  {
+    "subject": "项链、手镯与象牙珠",
+    "predicate": "体现",
+    "object": "身体装饰",
+    "ku_id": "KU01-07",
+    "evidence_id": "EV01-07"
+  },
+  {
+    "subject": "托姆森的古器物分类",
+    "predicate": "比较",
+    "object": "外观与材料",
+    "ku_id": "KU01-08",
+    "evidence_id": "EV01-08"
+  },
+  {
+    "subject": "部分定居生活",
+    "predicate": "可追溯至",
+    "object": "旧石器时代晚期",
+    "ku_id": "KU01-09",
+    "evidence_id": "EV01-09"
+  },
+  {
+    "subject": "英国湖区的绿岩",
+    "predicate": "用于",
+    "object": "兰代尔斧的制造",
+    "ku_id": "KU01-10",
+    "evidence_id": "EV01-10"
+  },
+  {
+    "subject": "早期陶器",
+    "predicate": "用于",
+    "object": "烹饪和储存",
+    "ku_id": "KU01-11",
+    "evidence_id": "EV01-11"
+  },
+  {
+    "subject": "陶器表面纹样",
+    "predicate": "可由",
+    "object": "绳索压印形成",
+    "ku_id": "KU01-12",
+    "evidence_id": "EV01-12"
+  },
+  {
+    "subject": "阿杰尔高原岩画",
+    "predicate": "表现",
+    "object": "畜牧场景",
+    "ku_id": "KU01-13",
+    "evidence_id": "EV01-13"
+  },
+  {
+    "subject": "岩画与早期书写",
+    "predicate": "共享",
+    "object": "以图形承载群体经验的特征",
+    "ku_id": "KU01-14",
+    "evidence_id": "EV01-14"
   }
 ]

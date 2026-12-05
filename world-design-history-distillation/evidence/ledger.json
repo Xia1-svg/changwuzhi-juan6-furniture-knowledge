@@ -405,5 +405,148 @@
     "claim_scope": "教材陈述",
     "independence_group": "马格林世界设计史",
     "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-02",
+    "ku_id": "KU01-02",
+    "field": "共有",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第2页",
+    "original_quote": "两者之间有着相似的目的性",
+    "claim_scope": "教材论述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-03",
+    "ku_id": "KU01-03",
+    "field": "以语法标记区分",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第3页",
+    "original_quote": "表示语法成分的视觉标志",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-04",
+    "ku_id": "KU01-04",
+    "field": "需要考虑",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第3页",
+    "original_quote": "根据当地的地理条件所创造的",
+    "claim_scope": "教材论述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-05",
+    "ku_id": "KU01-05",
+    "field": "分别用于",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第4页",
+    "original_quote": "鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-06",
+    "ku_id": "KU01-06",
+    "field": "按轮廓分为",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第4页",
+    "original_quote": "以心形、锥形、卵形等形状划分",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-07",
+    "ku_id": "KU01-07",
+    "field": "体现",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第6页",
+    "original_quote": "智人还制造了项链、手镯和象牙珠",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-08",
+    "ku_id": "KU01-08",
+    "field": "比较",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第7页",
+    "original_quote": "基于外观、材料和其他因素将相似的史前古器物联系起来",
+    "claim_scope": "教材论述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-09",
+    "ku_id": "KU01-09",
+    "field": "可追溯至",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第7页",
+    "original_quote": "旧石器时代晚期就已经存在一些分散的定居者",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-10",
+    "ku_id": "KU01-10",
+    "field": "用于",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第7页",
+    "original_quote": "绿岩为兰代尔斧子制造提供原材料",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-11",
+    "ku_id": "KU01-11",
+    "field": "用于",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第8页",
+    "original_quote": "陶器主要用来做饭和贮存东西",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-12",
+    "ku_id": "KU01-12",
+    "field": "可由",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第8页",
+    "original_quote": "常用装饰为绳子按压所形成的图案",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-13",
+    "ku_id": "KU01-13",
+    "field": "表现",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第9页",
+    "original_quote": "它们表现的是人类畜牧的情景",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV01-14",
+    "ku_id": "KU01-14",
+    "field": "共享",
+    "source_id": "S01",
+    "source_span": "章节 PDF 第9页",
+    "original_quote": "两者都是来源于群体经验的可视化表现形式",
+    "claim_scope": "教材论述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
   }
 ]

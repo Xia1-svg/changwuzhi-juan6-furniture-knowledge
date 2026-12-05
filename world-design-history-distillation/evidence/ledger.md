@@ -222,3 +222,81 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EV37 | KU37 | 为海军设计 | S37 | 章节 PDF 第40页 | 给海军设计的胶合板夹板 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
 
+## EV01-02
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-02 | KU01-02 | 共有 | S01 | 章节 PDF 第2页 | 两者之间有着相似的目的性 | 教材论述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-03
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-03 | KU01-03 | 以语法标记区分 | S01 | 章节 PDF 第3页 | 表示语法成分的视觉标志 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-04
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-04 | KU01-04 | 需要考虑 | S01 | 章节 PDF 第3页 | 根据当地的地理条件所创造的 | 教材论述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-05
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-05 | KU01-05 | 分别用于 | S01 | 章节 PDF 第4页 | 鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-06
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-06 | KU01-06 | 按轮廓分为 | S01 | 章节 PDF 第4页 | 以心形、锥形、卵形等形状划分 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-07
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-07 | KU01-07 | 体现 | S01 | 章节 PDF 第6页 | 智人还制造了项链、手镯和象牙珠 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-08
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-08 | KU01-08 | 比较 | S01 | 章节 PDF 第7页 | 基于外观、材料和其他因素将相似的史前古器物联系起来 | 教材论述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-09
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-09 | KU01-09 | 可追溯至 | S01 | 章节 PDF 第7页 | 旧石器时代晚期就已经存在一些分散的定居者 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-10
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-10 | KU01-10 | 用于 | S01 | 章节 PDF 第7页 | 绿岩为兰代尔斧子制造提供原材料 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-11
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-11 | KU01-11 | 用于 | S01 | 章节 PDF 第8页 | 陶器主要用来做饭和贮存东西 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-12
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-12 | KU01-12 | 可由 | S01 | 章节 PDF 第8页 | 常用装饰为绳子按压所形成的图案 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-13
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-13 | KU01-13 | 表现 | S01 | 章节 PDF 第9页 | 它们表现的是人类畜牧的情景 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV01-14
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV01-14 | KU01-14 | 共享 | S01 | 章节 PDF 第9页 | 两者都是来源于群体经验的可视化表现形式 | 教材论述 | 马格林世界设计史 | 2026-12-05 |
+

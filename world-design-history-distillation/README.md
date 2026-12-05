@@ -1,6 +1,10 @@
 # 世界设计史两卷 · 逐章知识蒸馏
 
-37 章各选一个可以用原文定位的案例。每张卡记录一个主体、一项关系、一个对象，附短引文与分析。第 26 章选取芬兰花瓶，可与[瑞典设计改革专题](../world-design-history-sweden/swedish-distillation/README.md)中的日用餐具对读。
+37 章均有带原文定位的案例。第一章已扩展至 14 张卡，全库共 50 张。
+
+[从第一章《史前时代》开始阅读](chapters/01/README.md)
+
+每张卡记录一个主体、一项关系、一个对象，附短引文与分析。第 26 章选取芬兰花瓶，可与[瑞典设计改革专题](../world-design-history-sweden/swedish-distillation/README.md)中的日用餐具对读。
 
 [跨章研究问题](topics/README.md) · [九列证据表](evidence/ledger.md) · [来源登记](sources/registry.json) · [结构化关系](relations.json)
 
