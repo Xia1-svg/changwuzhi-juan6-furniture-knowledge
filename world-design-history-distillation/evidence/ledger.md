@@ -300,3 +300,111 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EV01-14 | KU01-14 | 共享 | S01 | 章节 PDF 第9页 | 两者都是来源于群体经验的可视化表现形式 | 教材论述 | 马格林世界设计史 | 2026-12-05 |
 
+## EV02-02
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-02 | KU02-02 | 出现角色分化 | S02 | 章节 PDF 第3页 | 工匠与早期大规模灌溉和建筑项目设计者之间出现了分化 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-03
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-03 | KU02-03 | 被提出的用途包括 | S02 | 章节 PDF 第3页 | 边缘呈斜面，其用途至今仍然未知 | 教材转述的争议 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-04
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-04 | KU02-04 | 使用 | S02 | 章节 PDF 第4页 | 用芦苇笔在湿黏土上刻写楔形文字 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-05
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-05 | KU02-05 | 标识 | S02 | 章节 PDF 第5页 | 当这些图像被压印在广口瓶盖或房门上时，就证明该财产属于某个特定的人 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-06
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-06 | KU02-06 | 采用 | S02 | 章节 PDF 第6页 | 苏美尔人创造了更轻便的两轮推车，并引进了带辐条的轮子 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-07
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-07 | KU02-07 | 传播 | S02 | 章节 PDF 第8页 | 腓尼基商人将腓尼基字母传播至整个地中海地区 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-08
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-08 | KU02-08 | 储备 | S02 | 章节 PDF 第9页 | 剩余的粮食储存在大粮仓中以备未来所需 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-09
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-09 | KU02-09 | 受雇于 | S02 | 章节 PDF 第10页 | 玻璃物品的制造被严格限制在雇用了专业玻璃工人的皇家工坊中进行 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-10
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-10 | KU02-10 | 需要 | S02 | 章节 PDF 第11页 | 对于皇室家具来说，需要有木工、雕刻工、镀金工和画师 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-11
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-11 | KU02-11 | 用于 | S02 | 章节 PDF 第12页 | 饮水杯以及包括能够蒸煮整头羊的大锅在内的烹饪器具 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-12
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-12 | KU02-12 | 存在不同用途解释 | S02 | 章节 PDF 第13页 | 一些学者猜测它们可能是被用作宗教护身符 | 教材转述的争议 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-13
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-13 | KU02-13 | 典型器物包括 | S02 | 章节 PDF 第14页 | 典型器是一种带有小把手的朴素红陶壶 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-14
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-14 | KU02-14 | 支持 | S02 | 章节 PDF 第15页 | 考古学家在二里头发现了青铜工坊，表明那些青铜器是在现场进行浇铸的 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-15
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-15 | KU02-15 | 兼有 | S02 | 章节 PDF 第16页 | 器皿的足是由小的动物形铸件组成，既是一种装饰又兼具功能性 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-16
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-16 | KU02-16 | 承载 | S02 | 章节 PDF 第17页 | 用皮绳或丝弦串连在一起的竹简上记录较长的信息 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-17
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-17 | KU02-17 | 用于奢侈品制作的材料包括 | S02 | 章节 PDF 第17页 | 玉、黑曜石和磁铁矿制成的奢侈手工艺品 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-18
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-18 | KU02-18 | 存在不同解释 | S02 | 章节 PDF 第18页 | 对非洲冶铁的起源还没有形成一致的意见 | 教材转述的争议 | 马格林世界设计史 | 2026-12-05 |
+
+## EV02-19
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV02-19 | KU02-19 | 依赖 | S02 | 章节 PDF 第18页 | 必须依靠进口来获得这些金属 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+

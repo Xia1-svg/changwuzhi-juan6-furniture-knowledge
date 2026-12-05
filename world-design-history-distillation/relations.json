@@ -348,5 +348,131 @@
     "object": "以图形承载群体经验的特征",
     "ku_id": "KU01-14",
     "evidence_id": "EV01-14"
+  },
+  {
+    "subject": "城邦生产",
+    "predicate": "出现角色分化",
+    "object": "器物工匠与工程设计者",
+    "ku_id": "KU02-02",
+    "evidence_id": "EV02-02"
+  },
+  {
+    "subject": "乌鲁克斜口碗",
+    "predicate": "被提出的用途包括",
+    "object": "分发食物或神庙供奉",
+    "ku_id": "KU02-03",
+    "evidence_id": "EV02-03"
+  },
+  {
+    "subject": "苏美尔记录员",
+    "predicate": "使用",
+    "object": "芦苇笔与湿黏土",
+    "ku_id": "KU02-04",
+    "evidence_id": "EV02-04"
+  },
+  {
+    "subject": "苏美尔印章",
+    "predicate": "标识",
+    "object": "容器或房门所涉财产的归属",
+    "ku_id": "KU02-05",
+    "evidence_id": "EV02-05"
+  },
+  {
+    "subject": "苏美尔两轮车",
+    "predicate": "采用",
+    "object": "带辐条的车轮",
+    "ku_id": "KU02-06",
+    "evidence_id": "EV02-06"
+  },
+  {
+    "subject": "腓尼基商人",
+    "predicate": "传播",
+    "object": "腓尼基字母",
+    "ku_id": "KU02-07",
+    "evidence_id": "EV02-07"
+  },
+  {
+    "subject": "埃及国家粮仓",
+    "predicate": "储备",
+    "object": "农业剩余",
+    "ku_id": "KU02-08",
+    "evidence_id": "EV02-08"
+  },
+  {
+    "subject": "专业玻璃工人",
+    "predicate": "受雇于",
+    "object": "皇家工坊",
+    "ku_id": "KU02-09",
+    "evidence_id": "EV02-09"
+  },
+  {
+    "subject": "王室家具制作",
+    "predicate": "需要",
+    "object": "木工、雕刻工、镀金工和画师",
+    "ku_id": "KU02-10",
+    "evidence_id": "EV02-10"
+  },
+  {
+    "subject": "爱琴海日用铜器",
+    "predicate": "用于",
+    "object": "饮水与烹饪",
+    "ku_id": "KU02-11",
+    "evidence_id": "EV02-11"
+  },
+  {
+    "subject": "印度河流域印章",
+    "predicate": "存在不同用途解释",
+    "object": "护身符或商品标识",
+    "ku_id": "KU02-12",
+    "evidence_id": "EV02-12"
+  },
+  {
+    "subject": "裴李岗文化",
+    "predicate": "典型器物包括",
+    "object": "带小把手的红陶壶",
+    "ku_id": "KU02-13",
+    "evidence_id": "EV02-13"
+  },
+  {
+    "subject": "二里头工坊遗存",
+    "predicate": "支持",
+    "object": "遗址现场铸造青铜器的判断",
+    "ku_id": "KU02-14",
+    "evidence_id": "EV02-14"
+  },
+  {
+    "subject": "部分动物形器足",
+    "predicate": "兼有",
+    "object": "支撑和装饰作用",
+    "ku_id": "KU02-15",
+    "evidence_id": "EV02-15"
+  },
+  {
+    "subject": "串联竹简",
+    "predicate": "承载",
+    "object": "较长的信息",
+    "ku_id": "KU02-16",
+    "evidence_id": "EV02-16"
+  },
+  {
+    "subject": "奥尔梅克工匠",
+    "predicate": "用于奢侈品制作的材料包括",
+    "object": "玉、黑曜石和磁铁矿",
+    "ku_id": "KU02-17",
+    "evidence_id": "EV02-17"
+  },
+  {
+    "subject": "非洲冶铁技术的起源",
+    "predicate": "存在不同解释",
+    "object": "本地发展或外部传入",
+    "ku_id": "KU02-18",
+    "evidence_id": "EV02-18"
+  },
+  {
+    "subject": "斯堪的纳维亚青铜工艺",
+    "predicate": "依赖",
+    "object": "输入的铜与锡",
+    "ku_id": "KU02-19",
+    "evidence_id": "EV02-19"
   }
 ]

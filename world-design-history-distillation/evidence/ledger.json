@@ -548,5 +548,203 @@
     "claim_scope": "教材论述",
     "independence_group": "马格林世界设计史",
     "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-02",
+    "ku_id": "KU02-02",
+    "field": "出现角色分化",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第3页",
+    "original_quote": "工匠与早期大规模灌溉和建筑项目设计者之间出现了分化",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-03",
+    "ku_id": "KU02-03",
+    "field": "被提出的用途包括",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第3页",
+    "original_quote": "边缘呈斜面，其用途至今仍然未知",
+    "claim_scope": "教材转述的争议",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-04",
+    "ku_id": "KU02-04",
+    "field": "使用",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第4页",
+    "original_quote": "用芦苇笔在湿黏土上刻写楔形文字",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-05",
+    "ku_id": "KU02-05",
+    "field": "标识",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第5页",
+    "original_quote": "当这些图像被压印在广口瓶盖或房门上时，就证明该财产属于某个特定的人",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-06",
+    "ku_id": "KU02-06",
+    "field": "采用",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第6页",
+    "original_quote": "苏美尔人创造了更轻便的两轮推车，并引进了带辐条的轮子",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-07",
+    "ku_id": "KU02-07",
+    "field": "传播",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第8页",
+    "original_quote": "腓尼基商人将腓尼基字母传播至整个地中海地区",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-08",
+    "ku_id": "KU02-08",
+    "field": "储备",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第9页",
+    "original_quote": "剩余的粮食储存在大粮仓中以备未来所需",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-09",
+    "ku_id": "KU02-09",
+    "field": "受雇于",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第10页",
+    "original_quote": "玻璃物品的制造被严格限制在雇用了专业玻璃工人的皇家工坊中进行",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-10",
+    "ku_id": "KU02-10",
+    "field": "需要",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第11页",
+    "original_quote": "对于皇室家具来说，需要有木工、雕刻工、镀金工和画师",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-11",
+    "ku_id": "KU02-11",
+    "field": "用于",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第12页",
+    "original_quote": "饮水杯以及包括能够蒸煮整头羊的大锅在内的烹饪器具",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-12",
+    "ku_id": "KU02-12",
+    "field": "存在不同用途解释",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第13页",
+    "original_quote": "一些学者猜测它们可能是被用作宗教护身符",
+    "claim_scope": "教材转述的争议",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-13",
+    "ku_id": "KU02-13",
+    "field": "典型器物包括",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第14页",
+    "original_quote": "典型器是一种带有小把手的朴素红陶壶",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-14",
+    "ku_id": "KU02-14",
+    "field": "支持",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第15页",
+    "original_quote": "考古学家在二里头发现了青铜工坊，表明那些青铜器是在现场进行浇铸的",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-15",
+    "ku_id": "KU02-15",
+    "field": "兼有",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第16页",
+    "original_quote": "器皿的足是由小的动物形铸件组成，既是一种装饰又兼具功能性",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-16",
+    "ku_id": "KU02-16",
+    "field": "承载",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第17页",
+    "original_quote": "用皮绳或丝弦串连在一起的竹简上记录较长的信息",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-17",
+    "ku_id": "KU02-17",
+    "field": "用于奢侈品制作的材料包括",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第17页",
+    "original_quote": "玉、黑曜石和磁铁矿制成的奢侈手工艺品",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-18",
+    "ku_id": "KU02-18",
+    "field": "存在不同解释",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第18页",
+    "original_quote": "对非洲冶铁的起源还没有形成一致的意见",
+    "claim_scope": "教材转述的争议",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV02-19",
+    "ku_id": "KU02-19",
+    "field": "依赖",
+    "source_id": "S02",
+    "source_span": "章节 PDF 第18页",
+    "original_quote": "必须依靠进口来获得这些金属",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
   }
 ]
