@@ -612,3 +612,111 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EV04-19 | KU04-19 | 按类别收录 | S04 | 章节 PDF 第18页 | 水钟和蜡烛钟、饮水器和类似物品 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
 
+## EV05-02
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-02 | KU05-02 | 供应漆器给 | S05 | 章节 PDF 第3页 | 主要由朝廷控制的工厂生产并供给皇室和各种朝廷机构的官员使用 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-03
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-03 | KU05-03 | 按经营商品组织 | S05 | 章节 PDF 第5页 | 根据所售商品分类的行会 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-04
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-04 | KU05-04 | 用于 | S05 | 章节 PDF 第6页 | 木制翻水车则被用来提水灌溉农田 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-05
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-05 | KU05-05 | 通过重排用于 | S05 | 章节 PDF 第7页 | 一字一印，使用时根据需要的文字编排，字模可以重复使用 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-06
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-06 | KU05-06 | 因何终止 | S05 | 章节 PDF 第8页 | 锡字块吸墨性差，实验就因此终止了 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-07
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-07 | KU05-07 | 置入 | S05 | 章节 PDF 第9页 | 将这种卷轴放于木塔之中，分发到全日本的寺庙中供奉 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-08
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-08 | KU05-08 | 源于 | S05 | 章节 PDF 第10页 | 平假名文字来源于中国书法的草书 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-09
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-09 | KU05-09 | 出口至 | S05 | 章节 PDF 第11页 | 白色棉布出口到波斯、土耳其、阿拉伯和埃及 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-10
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-10 | KU05-10 | 刻于 | S05 | 章节 PDF 第12页 | 这些文字都被雕刻在遍布印度北部的许多大柱子上 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-11
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-11 | KU05-11 | 采用 | S05 | 章节 PDF 第13页 | 脱蜡铸造的青铜器皿，伊博乌科渥 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-12
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-12 | KU05-12 | 以手工制作满足日常所需 | S05 | 章节 PDF 第14页 | 他们从事制陶、编织品、皮革品等传统手艺以供日常所需 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-13
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-13 | KU05-13 | 汇集 | S05 | 章节 PDF 第14页 | 建造工程中汇集了无数工匠和技术建造工人 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-14
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-14 | KU05-14 | 在使用铁器后持续从事 | S05 | 章节 PDF 第15页 | 他们还是继续狩猎和采集活动 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-15
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-15 | KU05-15 | 将精英墓中人形瓮棺解释为 | S05 | 章节 PDF 第15页 | 一些学者认为，当时高级官员和精英们坟墓中的人形瓮棺描绘的是祖先而不是神 | 教材转述观点 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-16
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-16 | KU05-16 | 用于成形 | S05 | 章节 PDF 第15页 | 用来制造碗的基本形状的陶土模具 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-17
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-17 | KU05-17 | 将器身塑为 | S05 | 章节 PDF 第16页 | 他们还创造了人类头部形状的器皿 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-18
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-18 | KU05-18 | 描绘 | S05 | 章节 PDF 第16页 | 多色花瓶上的复杂场景描绘的是当时的历史事件，或者超自然，或神话故事 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV05-19
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV05-19 | KU05-19 | 以皂石雕成 | S05 | 章节 PDF 第17页 | 用皂石雕刻出了一种知名工艺品--海豹油灯 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+

@@ -712,5 +712,131 @@
     "object": "计时、供水与提水等装置",
     "ku_id": "KU04-19",
     "evidence_id": "EV04-19"
+  },
+  {
+    "subject": "汉代宫廷作坊",
+    "predicate": "供应漆器给",
+    "object": "皇室与官员",
+    "ku_id": "KU05-02",
+    "evidence_id": "EV05-02"
+  },
+  {
+    "subject": "宋代城市商人",
+    "predicate": "按经营商品组织",
+    "object": "行会",
+    "ku_id": "KU05-03",
+    "evidence_id": "EV05-03"
+  },
+  {
+    "subject": "木制翻水车",
+    "predicate": "用于",
+    "object": "提水灌田",
+    "ku_id": "KU05-04",
+    "evidence_id": "EV05-04"
+  },
+  {
+    "subject": "胶泥活字",
+    "predicate": "通过重排用于",
+    "object": "不同文本的印制",
+    "ku_id": "KU05-05",
+    "evidence_id": "EV05-05"
+  },
+  {
+    "subject": "王祯的锡字试验",
+    "predicate": "因何终止",
+    "object": "字块吸墨性差",
+    "ku_id": "KU05-06",
+    "evidence_id": "EV05-06"
+  },
+  {
+    "subject": "微型佛经卷轴",
+    "predicate": "置入",
+    "object": "供奉用木塔",
+    "ku_id": "KU05-07",
+    "evidence_id": "EV05-07"
+  },
+  {
+    "subject": "平假名字形",
+    "predicate": "源于",
+    "object": "汉字草书",
+    "ku_id": "KU05-08",
+    "evidence_id": "EV05-08"
+  },
+  {
+    "subject": "平纹白棉布",
+    "predicate": "出口至",
+    "object": "波斯、土耳其、阿拉伯和埃及",
+    "ku_id": "KU05-09",
+    "evidence_id": "EV05-09"
+  },
+  {
+    "subject": "阿育王法令",
+    "predicate": "刻于",
+    "object": "印度北部多处石柱",
+    "ku_id": "KU05-10",
+    "evidence_id": "EV05-10"
+  },
+  {
+    "subject": "图5.08所示器皿",
+    "predicate": "采用",
+    "object": "脱蜡铸造",
+    "ku_id": "KU05-11",
+    "evidence_id": "EV05-11"
+  },
+  {
+    "subject": "教材所述柏柏尔群体",
+    "predicate": "以手工制作满足日常所需",
+    "object": "陶器、编织品与皮革品",
+    "ku_id": "KU05-12",
+    "evidence_id": "EV05-12"
+  },
+  {
+    "subject": "凯鲁万大清真寺的建设",
+    "predicate": "汇集",
+    "object": "工匠与技术建造人员",
+    "ku_id": "KU05-13",
+    "evidence_id": "EV05-13"
+  },
+  {
+    "subject": "部分班图群体",
+    "predicate": "在使用铁器后持续从事",
+    "object": "狩猎和采集",
+    "ku_id": "KU05-14",
+    "evidence_id": "EV05-14"
+  },
+  {
+    "subject": "部分学者",
+    "predicate": "将精英墓中人形瓮棺解释为",
+    "object": "祖先形象",
+    "ku_id": "KU05-15",
+    "evidence_id": "EV05-15"
+  },
+  {
+    "subject": "特奥蒂瓦坎一处作坊的陶土模具",
+    "predicate": "用于成形",
+    "object": "碗的基本轮廓",
+    "ku_id": "KU05-16",
+    "evidence_id": "EV05-16"
+  },
+  {
+    "subject": "莫希陶工",
+    "predicate": "将器身塑为",
+    "object": "人头形象",
+    "ku_id": "KU05-17",
+    "evidence_id": "EV05-17"
+  },
+  {
+    "subject": "玛雅多色花瓶",
+    "predicate": "描绘",
+    "object": "历史事件与神话等场景",
+    "ku_id": "KU05-18",
+    "evidence_id": "EV05-18"
+  },
+  {
+    "subject": "因纽特制作者",
+    "predicate": "以皂石雕成",
+    "object": "海豹油灯",
+    "ku_id": "KU05-19",
+    "evidence_id": "EV05-19"
   }
 ]
