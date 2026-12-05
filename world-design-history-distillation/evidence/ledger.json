@@ -922,5 +922,203 @@
     "claim_scope": "教材陈述",
     "independence_group": "马格林世界设计史",
     "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-02",
+    "ku_id": "KU04-02",
+    "field": "在修道院生产中采用",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第3页",
+    "original_quote": "采用机械装置组合",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-03",
+    "ku_id": "KU04-03",
+    "field": "以铁刃替代",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第4页",
+    "original_quote": "铁制刀刃取代了地中海耕犁的木齿",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-04",
+    "ku_id": "KU04-04",
+    "field": "规定",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第5页",
+    "original_quote": "一英寸布条上纺织线的数量",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-05",
+    "ku_id": "KU04-05",
+    "field": "影响",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第6页",
+    "original_quote": "中世纪的国王和地主有时会出行，因此一些家具设计成了可移动的形式",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-06",
+    "ku_id": "KU04-06",
+    "field": "配置",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第7页",
+    "original_quote": "用于展示书籍的诵经台、橱柜及书架",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-07",
+    "ku_id": "KU04-07",
+    "field": "使用",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第8页",
+    "original_quote": "玻璃行业需要木材作为熔炉的燃料",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-08",
+    "ku_id": "KU04-08",
+    "field": "在外墙设置",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第9页",
+    "original_quote": "雕刻着精美圣徒肖像的外墙",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-09",
+    "ku_id": "KU04-09",
+    "field": "借助绘画",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第11页",
+    "original_quote": "他把绘画当作广泛表达思想的工具",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-10",
+    "ku_id": "KU04-10",
+    "field": "在月份插画中编入",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第12页",
+    "original_quote": "每个月份的插画中都有一个天文图表，描述星座和月相",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-11",
+    "ku_id": "KU04-11",
+    "field": "从私人或家族扩展到",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第13页",
+    "original_quote": "其使用范围也从私人或家族扩大到了机构和协会",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-12",
+    "ku_id": "KU04-12",
+    "field": "有助于传播",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第14页",
+    "original_quote": "纸张表面比羊皮纸更为光滑，有助于精致草写体的传播扩散",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-13",
+    "ku_id": "KU04-13",
+    "field": "用于",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第14页",
+    "original_quote": "作为建筑碑文字体被广泛使用",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-14",
+    "ku_id": "KU04-14",
+    "field": "整理",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第14页",
+    "original_quote": "他建立了一套有序且通用的规则",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-15",
+    "ku_id": "KU04-15",
+    "field": "需要考虑",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第16页",
+    "original_quote": "考虑工匠在硬质材料，如石头、砖块、陶瓷或泥灰上做工的需要",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-16",
+    "ku_id": "KU04-16",
+    "field": "在内部设置",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第16页",
+    "original_quote": "赞颂所有者的短句",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-17",
+    "ku_id": "KU04-17",
+    "field": "将药罐带到",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第17页",
+    "original_quote": "西班牙摩尔陶器商把阿尔巴雷洛罐带到了意大利",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-18",
+    "ku_id": "KU04-18",
+    "field": "广泛使用",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第17页",
+    "original_quote": "应用水平和垂直的水磨",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
+  },
+  {
+    "evidence_id": "EV04-19",
+    "ku_id": "KU04-19",
+    "field": "按类别收录",
+    "source_id": "S04",
+    "source_span": "章节 PDF 第18页",
+    "original_quote": "水钟和蜡烛钟、饮水器和类似物品",
+    "claim_scope": "教材陈述",
+    "independence_group": "马格林世界设计史",
+    "accessed_date": "2026-12-05"
   }
 ]

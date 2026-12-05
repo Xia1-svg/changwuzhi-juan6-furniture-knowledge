@@ -586,5 +586,131 @@
     "object": "星与新月",
     "ku_id": "KU03-17",
     "evidence_id": "EV03-17"
+  },
+  {
+    "subject": "西多会",
+    "predicate": "在修道院生产中采用",
+    "object": "多种机械装置",
+    "ku_id": "KU04-02",
+    "evidence_id": "EV04-02"
+  },
+  {
+    "subject": "重型耕犁",
+    "predicate": "以铁刃替代",
+    "object": "木齿",
+    "ku_id": "KU04-03",
+    "evidence_id": "EV04-03"
+  },
+  {
+    "subject": "行会条例",
+    "predicate": "规定",
+    "object": "单位长度内的纱线数量",
+    "ku_id": "KU04-04",
+    "evidence_id": "EV04-04"
+  },
+  {
+    "subject": "国王和地主的出行",
+    "predicate": "影响",
+    "object": "家具的可移动设计",
+    "ku_id": "KU04-05",
+    "evidence_id": "EV04-05"
+  },
+  {
+    "subject": "修道院图书馆",
+    "predicate": "配置",
+    "object": "诵经台、橱柜和书架",
+    "ku_id": "KU04-06",
+    "evidence_id": "EV04-06"
+  },
+  {
+    "subject": "玻璃熔炉",
+    "predicate": "使用",
+    "object": "木材燃料",
+    "ku_id": "KU04-07",
+    "evidence_id": "EV04-07"
+  },
+  {
+    "subject": "哥特式教堂",
+    "predicate": "在外墙设置",
+    "object": "圣徒肖像",
+    "ku_id": "KU04-08",
+    "evidence_id": "EV04-08"
+  },
+  {
+    "subject": "维拉尔·德·奥内库尔",
+    "predicate": "借助绘画",
+    "object": "表达和发展构想",
+    "ku_id": "KU04-09",
+    "evidence_id": "EV04-09"
+  },
+  {
+    "subject": "《贝里公爵的豪华时祷书》",
+    "predicate": "在月份插画中编入",
+    "object": "星座和月相",
+    "ku_id": "KU04-10",
+    "evidence_id": "EV04-10"
+  },
+  {
+    "subject": "中世纪徽章",
+    "predicate": "从私人或家族扩展到",
+    "object": "机构和协会",
+    "ku_id": "KU04-11",
+    "evidence_id": "EV04-11"
+  },
+  {
+    "subject": "相对平滑的纸面",
+    "predicate": "有助于传播",
+    "object": "精细草写体",
+    "ku_id": "KU04-12",
+    "evidence_id": "EV04-12"
+  },
+  {
+    "subject": "库法体",
+    "predicate": "用于",
+    "object": "建筑碑铭与《古兰经》书稿",
+    "ku_id": "KU04-13",
+    "evidence_id": "EV04-13"
+  },
+  {
+    "subject": "伊本·穆格莱",
+    "predicate": "整理",
+    "object": "抄写既有字体的规则",
+    "ku_id": "KU04-14",
+    "evidence_id": "EV04-14"
+  },
+  {
+    "subject": "铭文设计者",
+    "predicate": "需要考虑",
+    "object": "硬质材料上的施工条件",
+    "ku_id": "KU04-15",
+    "evidence_id": "EV04-15"
+  },
+  {
+    "subject": "波斯或阿富汗地区的一例金属笔盒",
+    "predicate": "在内部设置",
+    "object": "赞颂所有者的库法体文字",
+    "ku_id": "KU04-16",
+    "evidence_id": "EV04-16"
+  },
+  {
+    "subject": "西班牙摩尔陶器商",
+    "predicate": "将药罐带到",
+    "object": "意大利",
+    "ku_id": "KU04-17",
+    "evidence_id": "EV04-17"
+  },
+  {
+    "subject": "九世纪阿拉伯地区",
+    "predicate": "广泛使用",
+    "object": "水平和垂直两类水磨",
+    "ku_id": "KU04-18",
+    "evidence_id": "EV04-18"
+  },
+  {
+    "subject": "加扎利的《精巧机械装置知识》",
+    "predicate": "按类别收录",
+    "object": "计时、供水与提水等装置",
+    "ku_id": "KU04-19",
+    "evidence_id": "EV04-19"
   }
 ]

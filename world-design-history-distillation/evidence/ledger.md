@@ -504,3 +504,111 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EV03-17 | KU03-17 | 选作城市标志 | S03 | 章节 PDF 第12页 | 拜占庭选择将星星和新月作为标志 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
 
+## EV04-02
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-02 | KU04-02 | 在修道院生产中采用 | S04 | 章节 PDF 第3页 | 采用机械装置组合 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-03
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-03 | KU04-03 | 以铁刃替代 | S04 | 章节 PDF 第4页 | 铁制刀刃取代了地中海耕犁的木齿 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-04
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-04 | KU04-04 | 规定 | S04 | 章节 PDF 第5页 | 一英寸布条上纺织线的数量 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-05
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-05 | KU04-05 | 影响 | S04 | 章节 PDF 第6页 | 中世纪的国王和地主有时会出行，因此一些家具设计成了可移动的形式 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-06
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-06 | KU04-06 | 配置 | S04 | 章节 PDF 第7页 | 用于展示书籍的诵经台、橱柜及书架 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-07
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-07 | KU04-07 | 使用 | S04 | 章节 PDF 第8页 | 玻璃行业需要木材作为熔炉的燃料 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-08
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-08 | KU04-08 | 在外墙设置 | S04 | 章节 PDF 第9页 | 雕刻着精美圣徒肖像的外墙 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-09
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-09 | KU04-09 | 借助绘画 | S04 | 章节 PDF 第11页 | 他把绘画当作广泛表达思想的工具 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-10
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-10 | KU04-10 | 在月份插画中编入 | S04 | 章节 PDF 第12页 | 每个月份的插画中都有一个天文图表，描述星座和月相 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-11
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-11 | KU04-11 | 从私人或家族扩展到 | S04 | 章节 PDF 第13页 | 其使用范围也从私人或家族扩大到了机构和协会 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-12
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-12 | KU04-12 | 有助于传播 | S04 | 章节 PDF 第14页 | 纸张表面比羊皮纸更为光滑，有助于精致草写体的传播扩散 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-13
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-13 | KU04-13 | 用于 | S04 | 章节 PDF 第14页 | 作为建筑碑文字体被广泛使用 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-14
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-14 | KU04-14 | 整理 | S04 | 章节 PDF 第14页 | 他建立了一套有序且通用的规则 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-15
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-15 | KU04-15 | 需要考虑 | S04 | 章节 PDF 第16页 | 考虑工匠在硬质材料，如石头、砖块、陶瓷或泥灰上做工的需要 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-16
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-16 | KU04-16 | 在内部设置 | S04 | 章节 PDF 第16页 | 赞颂所有者的短句 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-17
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-17 | KU04-17 | 将药罐带到 | S04 | 章节 PDF 第17页 | 西班牙摩尔陶器商把阿尔巴雷洛罐带到了意大利 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-18
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-18 | KU04-18 | 广泛使用 | S04 | 章节 PDF 第17页 | 应用水平和垂直的水磨 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+
+## EV04-19
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EV04-19 | KU04-19 | 按类别收录 | S04 | 章节 PDF 第18页 | 水钟和蜡烛钟、饮水器和类似物品 | 教材陈述 | 马格林世界设计史 | 2026-12-05 |
+

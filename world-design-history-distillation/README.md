@@ -1,8 +1,8 @@
 # 世界设计史两卷 · 逐章知识蒸馏
 
-37 章均有带原文定位的案例。第一章有 14 张卡，第二章有 19 张卡，第三章有 17 张卡，全库共 84 张。
+37 章均有带原文定位的案例。第一章有 14 张卡，第二章有 19 张卡，第三章有 17 张卡，第四章有 19 张卡，全库共 102 张。
 
-[从第一章《史前时代》开始阅读](chapters/01/README.md) · [第二章《早期文明》](chapters/02/README.md) · [第三章《古典时期和早期拜占庭》](chapters/03/README.md)
+[从第一章《史前时代》开始阅读](chapters/01/README.md) · [第二章《早期文明》](chapters/02/README.md) · [第三章《古典时期和早期拜占庭》](chapters/03/README.md) · [第四章《中世纪欧洲和伊斯兰世界》](chapters/04/README.md)
 
 每张卡记录一个主体、一项关系、一个对象，附短引文与分析。第 26 章选取芬兰花瓶，可与[瑞典设计改革专题](../world-design-history-sweden/swedish-distillation/README.md)中的日用餐具对读。
 
