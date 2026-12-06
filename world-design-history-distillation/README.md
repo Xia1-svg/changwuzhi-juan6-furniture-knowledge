@@ -1,6 +1,6 @@
 # 世界设计史两卷 · 逐章知识蒸馏
 
-37 章均有带原文定位的案例。第一章有 14 张卡，第二章有 19 张卡，第三章有 17 张卡，第四章有 19 张卡，第五章有 19 张卡，全库共 120 张。
+37 章均有带原文定位的案例。第一章有 14 张卡，第二章有 19 张卡，第三章有 17 张卡，第四章有 19 张卡，第五章有 19 张卡，两卷全库共 415 张。
 
 [从第一章《史前时代》开始阅读](chapters/01/README.md) · [第二章《早期文明》](chapters/02/README.md) · [第三章《古典时期和早期拜占庭》](chapters/03/README.md) · [第四章《中世纪欧洲和伊斯兰世界》](chapters/04/README.md) · [第五章《亚洲、非洲和美洲》](chapters/05/README.md)
 
@@ -51,3 +51,42 @@
 | 35 | 亚洲：中国和暹罗 | [《美术生活》与印刷技术展示](units/KU35.md) | 16 |
 | 36 | 亚洲：日本 | [资生堂的企业刊物](units/KU36.md) | 26 |
 | 37 | 二战时期 | [伊姆斯夫妇的胶合板夹板](units/KU37.md) | 40 |
+
+## 第六至三十七章
+
+每章保留一张案例分析卡，再从正文文本层按主题筛选短引文。新增卡片是主题定位卡，便于回到教材页阅读上下文。
+
+| 章 | 章节入口 | 卡数 |
+| --- | --- | --- |
+| 6 | [欧洲文艺复兴与奥斯曼帝国](chapters/06/README.md) | 10 |
+| 7 | [文化的交汇](chapters/07/README.md) | 9 |
+| 8 | [欧洲与美国的工业革命](chapters/08/README.md) | 10 |
+| 9 | [博览会时代：英国](chapters/09/README.md) | 11 |
+| 10 | [手工艺理想与艺术运动：英国及其他地区](chapters/10/README.md) | 9 |
+| 11 | [博览会时代：英国之外的欧洲](chapters/11/README.md) | 11 |
+| 12 | [新艺术和装饰的冲动](chapters/12/README.md) | 11 |
+| 13 | [美国](chapters/13/README.md) | 10 |
+| 14 | [加拿大、澳大利亚和新西兰](chapters/14/README.md) | 11 |
+| 15 | [其他各个地区的初步工业化](chapters/15/README.md) | 11 |
+| 16 | [亚非地区及前工业化国家](chapters/16/README.md) | 11 |
+| 17 | [欧美现代设计](chapters/17/README.md) | 11 |
+| 18 | [先锋派的艺术与文学](chapters/18/README.md) | 6 |
+| 19 | [第一次世界大战](chapters/19/README.md) | 5 |
+| 20 | [苏联](chapters/20/README.md) | 9 |
+| 21 | [魏玛德国](chapters/21/README.md) | 10 |
+| 22 | [法国](chapters/22/README.md) | 11 |
+| 23 | [英国](chapters/23/README.md) | 9 |
+| 24 | [西欧与南欧](chapters/24/README.md) | 11 |
+| 25 | [中欧和东欧](chapters/25/README.md) | 11 |
+| 26 | [斯堪的纳维亚](chapters/26/README.md) | 11 |
+| 27 | [意大利、德国、苏联和葡萄牙](chapters/27/README.md) | 11 |
+| 28 | [美国](chapters/28/README.md) | 11 |
+| 29 | [拉丁美洲：古巴、墨西哥和巴西](chapters/29/README.md) | 11 |
+| 30 | [拉丁美洲：智利、阿根廷](chapters/30/README.md) | 11 |
+| 31 | [英联邦国家：加拿大、澳大利亚和新西兰](chapters/31/README.md) | 11 |
+| 32 | [近东及中东地区](chapters/32/README.md) | 11 |
+| 33 | [非洲](chapters/33/README.md) | 11 |
+| 34 | [亚洲：印度、缅甸及其他地区](chapters/34/README.md) | 10 |
+| 35 | [亚洲：中国和暹罗](chapters/35/README.md) | 10 |
+| 36 | [亚洲：日本](chapters/36/README.md) | 11 |
+| 37 | [二战时期](chapters/37/README.md) | 11 |

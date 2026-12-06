@@ -838,5 +838,2070 @@
     "object": "海豹油灯",
     "ku_id": "KU05-19",
     "evidence_id": "EV05-19"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "雕版印刷",
+    "ku_id": "KU06-02",
+    "evidence_id": "EV06-02"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "商标",
+    "ku_id": "KU06-03",
+    "evidence_id": "EV06-03"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU06-04",
+    "evidence_id": "EV06-04"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "学徒",
+    "ku_id": "KU06-05",
+    "evidence_id": "EV06-05"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU06-06",
+    "evidence_id": "EV06-06"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU06-07",
+    "evidence_id": "EV06-07"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "国际贸易",
+    "ku_id": "KU06-08",
+    "evidence_id": "EV06-08"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "轮船",
+    "ku_id": "KU06-09",
+    "evidence_id": "EV06-09"
+  },
+  {
+    "subject": "第6章《欧洲文艺复兴与奥斯曼帝国》",
+    "predicate": "讨论",
+    "object": "中产阶级",
+    "ku_id": "KU06-10",
+    "evidence_id": "EV06-10"
+  },
+  {
+    "subject": "第7章《文化的交汇》",
+    "predicate": "讨论",
+    "object": "活字印刷",
+    "ku_id": "KU07-02",
+    "evidence_id": "EV07-02"
+  },
+  {
+    "subject": "第7章《文化的交汇》",
+    "predicate": "讨论",
+    "object": "海报",
+    "ku_id": "KU07-03",
+    "evidence_id": "EV07-03"
+  },
+  {
+    "subject": "第7章《文化的交汇》",
+    "predicate": "讨论",
+    "object": "工匠",
+    "ku_id": "KU07-04",
+    "evidence_id": "EV07-04"
+  },
+  {
+    "subject": "第7章《文化的交汇》",
+    "predicate": "讨论",
+    "object": "学徒",
+    "ku_id": "KU07-05",
+    "evidence_id": "EV07-05"
+  },
+  {
+    "subject": "第7章《文化的交汇》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU07-06",
+    "evidence_id": "EV07-06"
+  },
+  {
+    "subject": "第7章《文化的交汇》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU07-07",
+    "evidence_id": "EV07-07"
+  },
+  {
+    "subject": "第7章《文化的交汇》",
+    "predicate": "讨论",
+    "object": "出口商品",
+    "ku_id": "KU07-08",
+    "evidence_id": "EV07-08"
+  },
+  {
+    "subject": "第7章《文化的交汇》",
+    "predicate": "讨论",
+    "object": "中产阶级",
+    "ku_id": "KU07-09",
+    "evidence_id": "EV07-09"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "雕版印刷",
+    "ku_id": "KU08-02",
+    "evidence_id": "EV08-02"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "商标",
+    "ku_id": "KU08-03",
+    "evidence_id": "EV08-03"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "大规模生产",
+    "ku_id": "KU08-04",
+    "evidence_id": "EV08-04"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "学徒",
+    "ku_id": "KU08-05",
+    "evidence_id": "EV08-05"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU08-06",
+    "evidence_id": "EV08-06"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU08-07",
+    "evidence_id": "EV08-07"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "国内市场",
+    "ku_id": "KU08-08",
+    "evidence_id": "EV08-08"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "铁路公司",
+    "ku_id": "KU08-09",
+    "evidence_id": "EV08-09"
+  },
+  {
+    "subject": "第8章《欧洲与美国的工业革命》",
+    "predicate": "讨论",
+    "object": "中产阶级",
+    "ku_id": "KU08-10",
+    "evidence_id": "EV08-10"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU09-02",
+    "evidence_id": "EV09-02"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU09-03",
+    "evidence_id": "EV09-03"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "机械化",
+    "ku_id": "KU09-04",
+    "evidence_id": "EV09-04"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU09-05",
+    "evidence_id": "EV09-05"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "室内设计",
+    "ku_id": "KU09-06",
+    "evidence_id": "EV09-06"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU09-07",
+    "evidence_id": "EV09-07"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "博物馆",
+    "ku_id": "KU09-08",
+    "evidence_id": "EV09-08"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "消费者",
+    "ku_id": "KU09-09",
+    "evidence_id": "EV09-09"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU09-10",
+    "evidence_id": "EV09-10"
+  },
+  {
+    "subject": "第9章《博览会时代：英国》",
+    "predicate": "讨论",
+    "object": "民族风格",
+    "ku_id": "KU09-11",
+    "evidence_id": "EV09-11"
+  },
+  {
+    "subject": "第10章《手工艺理想与艺术运动：英国及其他地区》",
+    "predicate": "讨论",
+    "object": "印刷厂",
+    "ku_id": "KU10-02",
+    "evidence_id": "EV10-02"
+  },
+  {
+    "subject": "第10章《手工艺理想与艺术运动：英国及其他地区》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU10-03",
+    "evidence_id": "EV10-03"
+  },
+  {
+    "subject": "第10章《手工艺理想与艺术运动：英国及其他地区》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU10-04",
+    "evidence_id": "EV10-04"
+  },
+  {
+    "subject": "第10章《手工艺理想与艺术运动：英国及其他地区》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU10-05",
+    "evidence_id": "EV10-05"
+  },
+  {
+    "subject": "第10章《手工艺理想与艺术运动：英国及其他地区》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU10-06",
+    "evidence_id": "EV10-06"
+  },
+  {
+    "subject": "第10章《手工艺理想与艺术运动：英国及其他地区》",
+    "predicate": "讨论",
+    "object": "博物馆",
+    "ku_id": "KU10-07",
+    "evidence_id": "EV10-07"
+  },
+  {
+    "subject": "第10章《手工艺理想与艺术运动：英国及其他地区》",
+    "predicate": "讨论",
+    "object": "消费者",
+    "ku_id": "KU10-08",
+    "evidence_id": "EV10-08"
+  },
+  {
+    "subject": "第10章《手工艺理想与艺术运动：英国及其他地区》",
+    "predicate": "讨论",
+    "object": "工人阶级",
+    "ku_id": "KU10-09",
+    "evidence_id": "EV10-09"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU11-02",
+    "evidence_id": "EV11-02"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "海报",
+    "ku_id": "KU11-03",
+    "evidence_id": "EV11-03"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "标准化",
+    "ku_id": "KU11-04",
+    "evidence_id": "EV11-04"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "设计学校",
+    "ku_id": "KU11-05",
+    "evidence_id": "EV11-05"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "家具制造",
+    "ku_id": "KU11-06",
+    "evidence_id": "EV11-06"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "玻璃器皿",
+    "ku_id": "KU11-07",
+    "evidence_id": "EV11-07"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU11-08",
+    "evidence_id": "EV11-08"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "百货商店",
+    "ku_id": "KU11-09",
+    "evidence_id": "EV11-09"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "铁路公司",
+    "ku_id": "KU11-10",
+    "evidence_id": "EV11-10"
+  },
+  {
+    "subject": "第11章《博览会时代：英国之外的欧洲》",
+    "predicate": "讨论",
+    "object": "中产阶级",
+    "ku_id": "KU11-11",
+    "evidence_id": "EV11-11"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU12-02",
+    "evidence_id": "EV12-02"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU12-03",
+    "evidence_id": "EV12-03"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "工匠",
+    "ku_id": "KU12-04",
+    "evidence_id": "EV12-04"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU12-05",
+    "evidence_id": "EV12-05"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU12-06",
+    "evidence_id": "EV12-06"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU12-07",
+    "evidence_id": "EV12-07"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "国际博览会",
+    "ku_id": "KU12-08",
+    "evidence_id": "EV12-08"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "出口",
+    "ku_id": "KU12-09",
+    "evidence_id": "EV12-09"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU12-10",
+    "evidence_id": "EV12-10"
+  },
+  {
+    "subject": "第12章《新艺术和装饰的冲动》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU12-11",
+    "evidence_id": "EV12-11"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "活字印刷",
+    "ku_id": "KU13-02",
+    "evidence_id": "EV13-02"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "广告设计",
+    "ku_id": "KU13-03",
+    "evidence_id": "EV13-03"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU13-04",
+    "evidence_id": "EV13-04"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU13-05",
+    "evidence_id": "EV13-05"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU13-06",
+    "evidence_id": "EV13-06"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU13-07",
+    "evidence_id": "EV13-07"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "消费者",
+    "ku_id": "KU13-08",
+    "evidence_id": "EV13-08"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "火车站",
+    "ku_id": "KU13-09",
+    "evidence_id": "EV13-09"
+  },
+  {
+    "subject": "第13章《美国》",
+    "predicate": "讨论",
+    "object": "工人阶级",
+    "ku_id": "KU13-10",
+    "evidence_id": "EV13-10"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU14-02",
+    "evidence_id": "EV14-02"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "商业广告",
+    "ku_id": "KU14-03",
+    "evidence_id": "EV14-03"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU14-04",
+    "evidence_id": "EV14-04"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU14-05",
+    "evidence_id": "EV14-05"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU14-06",
+    "evidence_id": "EV14-06"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU14-07",
+    "evidence_id": "EV14-07"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "工业展览",
+    "ku_id": "KU14-08",
+    "evidence_id": "EV14-08"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "国内市场",
+    "ku_id": "KU14-09",
+    "evidence_id": "EV14-09"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "铁路公司",
+    "ku_id": "KU14-10",
+    "evidence_id": "EV14-10"
+  },
+  {
+    "subject": "第14章《加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU14-11",
+    "evidence_id": "EV14-11"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU15-02",
+    "evidence_id": "EV15-02"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "商标",
+    "ku_id": "KU15-03",
+    "evidence_id": "EV15-03"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU15-04",
+    "evidence_id": "EV15-04"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU15-05",
+    "evidence_id": "EV15-05"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "家具",
+    "ku_id": "KU15-06",
+    "evidence_id": "EV15-06"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU15-07",
+    "evidence_id": "EV15-07"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU15-08",
+    "evidence_id": "EV15-08"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "出口商品",
+    "ku_id": "KU15-09",
+    "evidence_id": "EV15-09"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU15-10",
+    "evidence_id": "EV15-10"
+  },
+  {
+    "subject": "第15章《其他各个地区的初步工业化》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU15-11",
+    "evidence_id": "EV15-11"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU16-02",
+    "evidence_id": "EV16-02"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "海报",
+    "ku_id": "KU16-03",
+    "evidence_id": "EV16-03"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "大规模生产",
+    "ku_id": "KU16-04",
+    "evidence_id": "EV16-04"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU16-05",
+    "evidence_id": "EV16-05"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "家具",
+    "ku_id": "KU16-06",
+    "evidence_id": "EV16-06"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU16-07",
+    "evidence_id": "EV16-07"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "博物馆",
+    "ku_id": "KU16-08",
+    "evidence_id": "EV16-08"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "出口",
+    "ku_id": "KU16-09",
+    "evidence_id": "EV16-09"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "铁路公司",
+    "ku_id": "KU16-10",
+    "evidence_id": "EV16-10"
+  },
+  {
+    "subject": "第16章《亚非地区及前工业化国家》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU16-11",
+    "evidence_id": "EV16-11"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU17-02",
+    "evidence_id": "EV17-02"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU17-03",
+    "evidence_id": "EV17-03"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU17-04",
+    "evidence_id": "EV17-04"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU17-05",
+    "evidence_id": "EV17-05"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU17-06",
+    "evidence_id": "EV17-06"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU17-07",
+    "evidence_id": "EV17-07"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "万国博览会",
+    "ku_id": "KU17-08",
+    "evidence_id": "EV17-08"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "出口商品",
+    "ku_id": "KU17-09",
+    "evidence_id": "EV17-09"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "公共交通",
+    "ku_id": "KU17-10",
+    "evidence_id": "EV17-10"
+  },
+  {
+    "subject": "第17章《欧美现代设计》",
+    "predicate": "讨论",
+    "object": "中产阶级",
+    "ku_id": "KU17-11",
+    "evidence_id": "EV17-11"
+  },
+  {
+    "subject": "第18章《先锋派的艺术与文学》",
+    "predicate": "讨论",
+    "object": "石版印刷",
+    "ku_id": "KU18-02",
+    "evidence_id": "EV18-02"
+  },
+  {
+    "subject": "第18章《先锋派的艺术与文学》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU18-03",
+    "evidence_id": "EV18-03"
+  },
+  {
+    "subject": "第18章《先锋派的艺术与文学》",
+    "predicate": "讨论",
+    "object": "大规模生产",
+    "ku_id": "KU18-04",
+    "evidence_id": "EV18-04"
+  },
+  {
+    "subject": "第18章《先锋派的艺术与文学》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU18-05",
+    "evidence_id": "EV18-05"
+  },
+  {
+    "subject": "第18章《先锋派的艺术与文学》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU18-06",
+    "evidence_id": "EV18-06"
+  },
+  {
+    "subject": "第19章《第一次世界大战》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU19-02",
+    "evidence_id": "EV19-02"
+  },
+  {
+    "subject": "第19章《第一次世界大战》",
+    "predicate": "讨论",
+    "object": "机械化",
+    "ku_id": "KU19-03",
+    "evidence_id": "EV19-03"
+  },
+  {
+    "subject": "第19章《第一次世界大战》",
+    "predicate": "讨论",
+    "object": "铝合金",
+    "ku_id": "KU19-04",
+    "evidence_id": "EV19-04"
+  },
+  {
+    "subject": "第19章《第一次世界大战》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU19-05",
+    "evidence_id": "EV19-05"
+  },
+  {
+    "subject": "第20章《苏联》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU20-02",
+    "evidence_id": "EV20-02"
+  },
+  {
+    "subject": "第20章《苏联》",
+    "predicate": "讨论",
+    "object": "商业广告",
+    "ku_id": "KU20-03",
+    "evidence_id": "EV20-03"
+  },
+  {
+    "subject": "第20章《苏联》",
+    "predicate": "讨论",
+    "object": "大规模生产",
+    "ku_id": "KU20-04",
+    "evidence_id": "EV20-04"
+  },
+  {
+    "subject": "第20章《苏联》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU20-05",
+    "evidence_id": "EV20-05"
+  },
+  {
+    "subject": "第20章《苏联》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU20-06",
+    "evidence_id": "EV20-06"
+  },
+  {
+    "subject": "第20章《苏联》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU20-07",
+    "evidence_id": "EV20-07"
+  },
+  {
+    "subject": "第20章《苏联》",
+    "predicate": "讨论",
+    "object": "展览会",
+    "ku_id": "KU20-08",
+    "evidence_id": "EV20-08"
+  },
+  {
+    "subject": "第20章《苏联》",
+    "predicate": "讨论",
+    "object": "轮船",
+    "ku_id": "KU20-09",
+    "evidence_id": "EV20-09"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "出版社",
+    "ku_id": "KU21-02",
+    "evidence_id": "EV21-02"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU21-03",
+    "evidence_id": "EV21-03"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU21-04",
+    "evidence_id": "EV21-04"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU21-05",
+    "evidence_id": "EV21-05"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU21-06",
+    "evidence_id": "EV21-06"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "钢管",
+    "ku_id": "KU21-07",
+    "evidence_id": "EV21-07"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "国际博览会",
+    "ku_id": "KU21-08",
+    "evidence_id": "EV21-08"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "消费者",
+    "ku_id": "KU21-09",
+    "evidence_id": "EV21-09"
+  },
+  {
+    "subject": "第21章《魏玛德国》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU21-10",
+    "evidence_id": "EV21-10"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "排版",
+    "ku_id": "KU22-02",
+    "evidence_id": "EV22-02"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU22-03",
+    "evidence_id": "EV22-03"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU22-04",
+    "evidence_id": "EV22-04"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU22-05",
+    "evidence_id": "EV22-05"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU22-06",
+    "evidence_id": "EV22-06"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "钢管",
+    "ku_id": "KU22-07",
+    "evidence_id": "EV22-07"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "国际博览会",
+    "ku_id": "KU22-08",
+    "evidence_id": "EV22-08"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "消费者",
+    "ku_id": "KU22-09",
+    "evidence_id": "EV22-09"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU22-10",
+    "evidence_id": "EV22-10"
+  },
+  {
+    "subject": "第22章《法国》",
+    "predicate": "讨论",
+    "object": "中产阶级",
+    "ku_id": "KU22-11",
+    "evidence_id": "EV22-11"
+  },
+  {
+    "subject": "第23章《英国》",
+    "predicate": "讨论",
+    "object": "活字印刷",
+    "ku_id": "KU23-02",
+    "evidence_id": "EV23-02"
+  },
+  {
+    "subject": "第23章《英国》",
+    "predicate": "讨论",
+    "object": "广告设计",
+    "ku_id": "KU23-03",
+    "evidence_id": "EV23-03"
+  },
+  {
+    "subject": "第23章《英国》",
+    "predicate": "讨论",
+    "object": "标准化",
+    "ku_id": "KU23-04",
+    "evidence_id": "EV23-04"
+  },
+  {
+    "subject": "第23章《英国》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU23-05",
+    "evidence_id": "EV23-05"
+  },
+  {
+    "subject": "第23章《英国》",
+    "predicate": "讨论",
+    "object": "胶合板",
+    "ku_id": "KU23-06",
+    "evidence_id": "EV23-06"
+  },
+  {
+    "subject": "第23章《英国》",
+    "predicate": "讨论",
+    "object": "展览会",
+    "ku_id": "KU23-07",
+    "evidence_id": "EV23-07"
+  },
+  {
+    "subject": "第23章《英国》",
+    "predicate": "讨论",
+    "object": "消费者",
+    "ku_id": "KU23-08",
+    "evidence_id": "EV23-08"
+  },
+  {
+    "subject": "第23章《英国》",
+    "predicate": "讨论",
+    "object": "公共交通",
+    "ku_id": "KU23-09",
+    "evidence_id": "EV23-09"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU24-02",
+    "evidence_id": "EV24-02"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU24-03",
+    "evidence_id": "EV24-03"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU24-04",
+    "evidence_id": "EV24-04"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU24-05",
+    "evidence_id": "EV24-05"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU24-06",
+    "evidence_id": "EV24-06"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "钢管",
+    "ku_id": "KU24-07",
+    "evidence_id": "EV24-07"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU24-08",
+    "evidence_id": "EV24-08"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "国内市场",
+    "ku_id": "KU24-09",
+    "evidence_id": "EV24-09"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "城市规划",
+    "ku_id": "KU24-10",
+    "evidence_id": "EV24-10"
+  },
+  {
+    "subject": "第24章《西欧与南欧》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU24-11",
+    "evidence_id": "EV24-11"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU25-02",
+    "evidence_id": "EV25-02"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU25-03",
+    "evidence_id": "EV25-03"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU25-04",
+    "evidence_id": "EV25-04"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU25-05",
+    "evidence_id": "EV25-05"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU25-06",
+    "evidence_id": "EV25-06"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "胶合板",
+    "ku_id": "KU25-07",
+    "evidence_id": "EV25-07"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU25-08",
+    "evidence_id": "EV25-08"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "百货商店",
+    "ku_id": "KU25-09",
+    "evidence_id": "EV25-09"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU25-10",
+    "evidence_id": "EV25-10"
+  },
+  {
+    "subject": "第25章《中欧和东欧》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU25-11",
+    "evidence_id": "EV25-11"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "出版社",
+    "ku_id": "KU26-02",
+    "evidence_id": "EV26-02"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU26-03",
+    "evidence_id": "EV26-03"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU26-04",
+    "evidence_id": "EV26-04"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "艺术学院",
+    "ku_id": "KU26-05",
+    "evidence_id": "EV26-05"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU26-06",
+    "evidence_id": "EV26-06"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "胶合板",
+    "ku_id": "KU26-07",
+    "evidence_id": "EV26-07"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU26-08",
+    "evidence_id": "EV26-08"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "消费者",
+    "ku_id": "KU26-09",
+    "evidence_id": "EV26-09"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "汽车公司",
+    "ku_id": "KU26-10",
+    "evidence_id": "EV26-10"
+  },
+  {
+    "subject": "第26章《斯堪的纳维亚》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU26-11",
+    "evidence_id": "EV26-11"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU27-02",
+    "evidence_id": "EV27-02"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU27-03",
+    "evidence_id": "EV27-03"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU27-04",
+    "evidence_id": "EV27-04"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU27-05",
+    "evidence_id": "EV27-05"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU27-06",
+    "evidence_id": "EV27-06"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "钢管",
+    "ku_id": "KU27-07",
+    "evidence_id": "EV27-07"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU27-08",
+    "evidence_id": "EV27-08"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "百货商店",
+    "ku_id": "KU27-09",
+    "evidence_id": "EV27-09"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU27-10",
+    "evidence_id": "EV27-10"
+  },
+  {
+    "subject": "第27章《意大利、德国、苏联和葡萄牙》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU27-11",
+    "evidence_id": "EV27-11"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU28-02",
+    "evidence_id": "EV28-02"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "广告设计",
+    "ku_id": "KU28-03",
+    "evidence_id": "EV28-03"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU28-04",
+    "evidence_id": "EV28-04"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU28-05",
+    "evidence_id": "EV28-05"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU28-06",
+    "evidence_id": "EV28-06"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "钢管",
+    "ku_id": "KU28-07",
+    "evidence_id": "EV28-07"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU28-08",
+    "evidence_id": "EV28-08"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "邮购目录",
+    "ku_id": "KU28-09",
+    "evidence_id": "EV28-09"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "火车站",
+    "ku_id": "KU28-10",
+    "evidence_id": "EV28-10"
+  },
+  {
+    "subject": "第28章《美国》",
+    "predicate": "讨论",
+    "object": "中产阶级",
+    "ku_id": "KU28-11",
+    "evidence_id": "EV28-11"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU29-02",
+    "evidence_id": "EV29-02"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU29-03",
+    "evidence_id": "EV29-03"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU29-04",
+    "evidence_id": "EV29-04"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "设计教育",
+    "ku_id": "KU29-05",
+    "evidence_id": "EV29-05"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU29-06",
+    "evidence_id": "EV29-06"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "钢管",
+    "ku_id": "KU29-07",
+    "evidence_id": "EV29-07"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU29-08",
+    "evidence_id": "EV29-08"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "国内市场",
+    "ku_id": "KU29-09",
+    "evidence_id": "EV29-09"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "铁路公司",
+    "ku_id": "KU29-10",
+    "evidence_id": "EV29-10"
+  },
+  {
+    "subject": "第29章《拉丁美洲：古巴、墨西哥和巴西》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU29-11",
+    "evidence_id": "EV29-11"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU30-02",
+    "evidence_id": "EV30-02"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU30-03",
+    "evidence_id": "EV30-03"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "大规模生产",
+    "ku_id": "KU30-04",
+    "evidence_id": "EV30-04"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "课程设置",
+    "ku_id": "KU30-05",
+    "evidence_id": "EV30-05"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU30-06",
+    "evidence_id": "EV30-06"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU30-07",
+    "evidence_id": "EV30-07"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "博物馆",
+    "ku_id": "KU30-08",
+    "evidence_id": "EV30-08"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "国内市场",
+    "ku_id": "KU30-09",
+    "evidence_id": "EV30-09"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU30-10",
+    "evidence_id": "EV30-10"
+  },
+  {
+    "subject": "第30章《拉丁美洲：智利、阿根廷》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU30-11",
+    "evidence_id": "EV30-11"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU31-02",
+    "evidence_id": "EV31-02"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU31-03",
+    "evidence_id": "EV31-03"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU31-04",
+    "evidence_id": "EV31-04"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU31-05",
+    "evidence_id": "EV31-05"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU31-06",
+    "evidence_id": "EV31-06"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "胶合板",
+    "ku_id": "KU31-07",
+    "evidence_id": "EV31-07"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU31-08",
+    "evidence_id": "EV31-08"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "百货商店",
+    "ku_id": "KU31-09",
+    "evidence_id": "EV31-09"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "铁路公司",
+    "ku_id": "KU31-10",
+    "evidence_id": "EV31-10"
+  },
+  {
+    "subject": "第31章《英联邦国家：加拿大、澳大利亚和新西兰》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU31-11",
+    "evidence_id": "EV31-11"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU32-02",
+    "evidence_id": "EV32-02"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU32-03",
+    "evidence_id": "EV32-03"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU32-04",
+    "evidence_id": "EV32-04"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "学徒",
+    "ku_id": "KU32-05",
+    "evidence_id": "EV32-05"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU32-06",
+    "evidence_id": "EV32-06"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "胶合板",
+    "ku_id": "KU32-07",
+    "evidence_id": "EV32-07"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "国际博览会",
+    "ku_id": "KU32-08",
+    "evidence_id": "EV32-08"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "百货商店",
+    "ku_id": "KU32-09",
+    "evidence_id": "EV32-09"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "城市规划",
+    "ku_id": "KU32-10",
+    "evidence_id": "EV32-10"
+  },
+  {
+    "subject": "第32章《近东及中东地区》",
+    "predicate": "讨论",
+    "object": "工人阶级",
+    "ku_id": "KU32-11",
+    "evidence_id": "EV32-11"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU33-02",
+    "evidence_id": "EV33-02"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "商标",
+    "ku_id": "KU33-03",
+    "evidence_id": "EV33-03"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU33-04",
+    "evidence_id": "EV33-04"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU33-05",
+    "evidence_id": "EV33-05"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "家具制造",
+    "ku_id": "KU33-06",
+    "evidence_id": "EV33-06"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU33-07",
+    "evidence_id": "EV33-07"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "展览会",
+    "ku_id": "KU33-08",
+    "evidence_id": "EV33-08"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "出口商品",
+    "ku_id": "KU33-09",
+    "evidence_id": "EV33-09"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU33-10",
+    "evidence_id": "EV33-10"
+  },
+  {
+    "subject": "第33章《非洲》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU33-11",
+    "evidence_id": "EV33-11"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "书籍",
+    "ku_id": "KU34-02",
+    "evidence_id": "EV34-02"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU34-03",
+    "evidence_id": "EV34-03"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "手工作坊",
+    "ku_id": "KU34-04",
+    "evidence_id": "EV34-04"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU34-05",
+    "evidence_id": "EV34-05"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "室内设计",
+    "ku_id": "KU34-06",
+    "evidence_id": "EV34-06"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU34-07",
+    "evidence_id": "EV34-07"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "消费者",
+    "ku_id": "KU34-08",
+    "evidence_id": "EV34-08"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU34-09",
+    "evidence_id": "EV34-09"
+  },
+  {
+    "subject": "第34章《亚洲：印度、缅甸及其他地区》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU34-10",
+    "evidence_id": "EV34-10"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "出版社",
+    "ku_id": "KU35-02",
+    "evidence_id": "EV35-02"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "杂志封面",
+    "ku_id": "KU35-03",
+    "evidence_id": "EV35-03"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU35-04",
+    "evidence_id": "EV35-04"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "家具",
+    "ku_id": "KU35-05",
+    "evidence_id": "EV35-05"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "木刻",
+    "ku_id": "KU35-06",
+    "evidence_id": "EV35-06"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "展览会",
+    "ku_id": "KU35-07",
+    "evidence_id": "EV35-07"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "百货商店",
+    "ku_id": "KU35-08",
+    "evidence_id": "EV35-08"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU35-09",
+    "evidence_id": "EV35-09"
+  },
+  {
+    "subject": "第35章《亚洲：中国和暹罗》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU35-10",
+    "evidence_id": "EV35-10"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "平版印刷",
+    "ku_id": "KU36-02",
+    "evidence_id": "EV36-02"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU36-03",
+    "evidence_id": "EV36-03"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU36-04",
+    "evidence_id": "EV36-04"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "艺术学校",
+    "ku_id": "KU36-05",
+    "evidence_id": "EV36-05"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU36-06",
+    "evidence_id": "EV36-06"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "陶瓷",
+    "ku_id": "KU36-07",
+    "evidence_id": "EV36-07"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "工业展览",
+    "ku_id": "KU36-08",
+    "evidence_id": "EV36-08"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "百货商店",
+    "ku_id": "KU36-09",
+    "evidence_id": "EV36-09"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "铁路公司",
+    "ku_id": "KU36-10",
+    "evidence_id": "EV36-10"
+  },
+  {
+    "subject": "第36章《亚洲：日本》",
+    "predicate": "讨论",
+    "object": "民族主义",
+    "ku_id": "KU36-11",
+    "evidence_id": "EV36-11"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "书籍插图",
+    "ku_id": "KU37-02",
+    "evidence_id": "EV37-02"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "海报设计",
+    "ku_id": "KU37-03",
+    "evidence_id": "EV37-03"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "批量生产",
+    "ku_id": "KU37-04",
+    "evidence_id": "EV37-04"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "设计学校",
+    "ku_id": "KU37-05",
+    "evidence_id": "EV37-05"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "家具设计",
+    "ku_id": "KU37-06",
+    "evidence_id": "EV37-06"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "胶合板",
+    "ku_id": "KU37-07",
+    "evidence_id": "EV37-07"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "世界博览会",
+    "ku_id": "KU37-08",
+    "evidence_id": "EV37-08"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "百货商店",
+    "ku_id": "KU37-09",
+    "evidence_id": "EV37-09"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "铁路",
+    "ku_id": "KU37-10",
+    "evidence_id": "EV37-10"
+  },
+  {
+    "subject": "第37章《二战时期》",
+    "predicate": "讨论",
+    "object": "中产阶级",
+    "ku_id": "KU37-11",
+    "evidence_id": "EV37-11"
   }
 ]
